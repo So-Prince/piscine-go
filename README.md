@@ -25,6 +25,7 @@ The module pins `github.com/01-edu/z01` in `go.mod`. Go downloads and verifies t
 From the repository root:
 
 ```bash
+go mod tidy
 go test ./...
 go vet ./...
 ```
