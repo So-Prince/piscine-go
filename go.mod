@@ -1,3 +1,3 @@
-module piscine-go
+module github.com/So-Prince/piscine-go
 
-go 1.22.2
+go 1.22
