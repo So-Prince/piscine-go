@@ -1,35 +1,61 @@
 # Go Piscine Exercises
 
-A collection of Go programming exercises completed during my Learn2Earn training.
-
-## Overview
-The repository contains focused implementations of foundational Go functions and data structures. Many source files use the `piscine` package and are not standalone command-line applications.
+A collection of Go programming exercises completed during my Learn2Earn training. The repository focuses on implementing foundational functions, algorithms, data structures, and small command-line utilities.
 
 ## Topics explored
-- Variables, types, operators, and control flow
-- Functions and recursion
-- Strings, runes, and character handling
-- Slices, arrays, and sorting
-- Numeric conversions and arithmetic
-- Linked lists and binary-tree operations
-- Searching and algorithmic problem solving
-- Basic command-line and shell exercises
+
+- Strings, runes, and numeric conversions
+- Arrays, slices, sorting, and iteration
+- Recursion and algorithmic problem-solving
+- Linked lists and binary trees
+- Searching and tree traversal
+- Basic command-line programs and shell exercises
 
 ## Requirements
-- Go installed and available on your PATH.
 
-    go version
+- Go 1.22 or later.
+- Uses the educational `github.com/01-edu/z01` package for rune-based output in selected exercises.
 
-## Build and check
+## Dependencies
+
+The module pins `github.com/01-edu/z01` in `go.mod`. Go downloads and verifies this dependency when building or testing the repository.
+
+## Run checks
+
 From the repository root:
 
-    go test ./...
-    go vet ./...
+```bash
+go mod tidy
+go test ./...
+go vet ./...
+```
 
-Some exercises may require dedicated test files or a small test driver before they can be executed independently. Do not run all source files as one program: many define the same package-level exercise functions and do not provide a standalone main entry point.
+This repository is an exercise collection rather than one standalone application. Many source files implement individual functions in the `piscine` package; small command-line exercises live in their own subdirectories.
 
-## Purpose
-This is a learning repository documenting my progress with Go fundamentals, algorithms, data structures, and problem-solving.
+## Representative implementations
+
+- `Abort` — returns the median of five integers.
+- `BasicAtoi` — converts a digit string to an integer.
+- `BTreeInsertData` — inserts values into a binary search tree and maintains parent links.
+
+The test suite covers these representative functions. The remaining exercises are still being expanded with focused tests.
+
+## Project structure
+
+```text
+.
+├── *.go
+├── boolean/
+├── cat/
+├── doop/
+├── displayfile/
+├── go.mod
+├── piscine_test.go
+└── README.md
+```
 
 ## Author
+
 Prince Ofuru Solomon — [GitHub](https://github.com/So-Prince) · [LinkedIn](https://linkedin.com/in/prince-ofuru-solomon)
+
+*Learning repository documenting Go fundamentals and problem-solving practice.*
