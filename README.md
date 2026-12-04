@@ -14,7 +14,11 @@ A collection of Go programming exercises completed during my Learn2Earn training
 ## Requirements
 
 - Go 1.22 or later.
-- No third-party Go dependencies.
+- Uses the educational `github.com/01-edu/z01` package for rune-based output in selected exercises.
+
+## Dependencies
+
+The module pins `github.com/01-edu/z01` in `go.mod`. Go downloads and verifies this dependency when building or testing the repository.
 
 ## Run checks
 
