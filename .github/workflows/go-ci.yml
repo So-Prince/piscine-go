@@ -1,0 +1,25 @@
+name: Go CI
+
+on:
+  push:
+    branches: [main, "engineering/**"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Test all packages
+        run: go test ./...
+      - name: Vet all packages
+        run: go vet ./...
